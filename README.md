@@ -1,4 +1,21 @@
-## Hi there 👋
+# Hi, I'm Rajvirsinh Solanki 👋
+
+🎓 BCA Final Year Student
+
+💻 Interested in Software Development
+
+🌱 Currently Learning Java, Python and MySQL
+
+🛠️ Skills
+- Java
+- Python
+- MySQL
+- HTML & CSS
+
+🚀 Working on
+- Inventory Management System
+
+📍 Gujarat, India
 
 <!--
 **rajvirsinh-codes/rajvirsinh-codes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
