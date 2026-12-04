@@ -4,10 +4,9 @@
 
 💻 Interested in Software Development
 
-🌱 Currently Learning Java, Python and MySQL
+🌱 Currently Learning Python and MySQL
 
 🛠️ Skills
-- Java
 - Python
 - MySQL
 - HTML & CSS
